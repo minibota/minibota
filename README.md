@@ -1,130 +1,177 @@
-# Pavel Stephan Muñoz
+# Pavel S. Muñoz
 
-Technology Architect · Founder of Minibota Labs LLC · Hands-on Engineer
+**Principal Engineer & Platform Architect**  
+Cloud Platforms · Data Systems · Rules Engines · Security & Compliance · Engineering Leadership
 
-I design and build **cloud platforms, Linux-based systems, backend software, automation workflows, and data-intensive applications**, with a strong focus on **clarity, performance, and long-term maintainability**.
+I’m a Principal-level software engineer and technology leader with 20+ years of experience designing, building, and evolving production systems.
 
-I enjoy solving complex technical problems end-to-end—from architecture and infrastructure to implementation and production. My work combines **software architecture, Linux, cloud infrastructure, data engineering, and automation** to build systems that remain understandable and maintainable for years.
+My work sits at the intersection of **software architecture, cloud infrastructure, data platforms, distributed systems, and compliance-ready engineering**. I’m particularly interested in systems that have to evolve over years, operate reliably under real-world constraints, and remain understandable as teams, requirements, and data models change.
 
-Building:
-- 🚀 CronCommander → https://www.croncommander.com
-- ⚙️ RuleGenius → https://www.rulegenius.com
-- 💬 Form-Talk → https://www.form-talk.com
+I currently lead technology at the **Committee on Sustainability Assessment (COSA)** and build products through **Minibota Labs LLC**.
 
----
-
-## Featured Products
-
-### CronCommander (Founder)
-**Domain:** scheduling, automation, orchestration  
-**Status:** Public product
-
-CronCommander is a modern platform for monitoring, managing, and understanding scheduled workloads. It explores how to build reliable control planes for time-based execution with strong observability and operational clarity.
-
-Key ideas:
-- Reliable scheduled execution
-- Automation ownership
-- Observability and diagnostics
-- Cloud-native architecture
+I work comfortably across the stack: architectural when required, close to the code when needed, and focused on helping engineering teams make better technical decisions with less friction.
 
 ---
 
-### RuleGenius (Founder)
-**Domain:** rule engines, validation, data governance  
-**Status:** In active development
+## What I Work On
 
-RuleGenius explores how complex business rules can be modeled, versioned, tested, and evolved without embedding them directly into application code.
-
-Key ideas:
-- Rule abstraction
-- Human-readable DSLs
-- Versioning and auditability
-- High-performance rule evaluation
-
-This project strongly influences my thinking around long-lived systems and governance-heavy domains.
-
----
-
-### Form-Talk
-**Domain:** conversational systems, workflows  
-**Status:** Research & development
-
-Form-Talk explores how structured data collection can become a conversation instead of a traditional form, emphasizing event-driven workflows and explicit state transitions.
-
-Key ideas:
-- Conversational workflows
-- Progressive validation
-- Event-driven architecture
-- Human-centered data collection
+- Cloud-native platform architecture
+- Backend and distributed systems
+- Data-intensive applications and pipelines
+- Rules engines and domain-specific languages (DSLs)
+- Multi-tenant SaaS architecture
+- Security, privacy, auditability, and compliance-ready systems
+- APIs and systems integration
+- Production reliability and observability
+- Technical strategy and long-term platform evolution
+- Engineering leadership, architecture reviews, and technical mentoring
 
 ---
 
-## Selected Client Work
+## Current Product Engineering
 
-### Sustainability Information System (SIS) — Private Production Platform
+### RuleGenius / RuleScript
 
-Designed and evolved a private Sustainability Information System used to support international sustainability programs across multiple organizations, stakeholder types, and reporting workflows.
+**Rules engines · Data validation · DSL design · Data governance**
 
-The system handles complex sustainability data collection, validation, assessment, auditability, and governance requirements in a multi-tenant production environment. Much of the work involved turning changing standards and program-specific rules into maintainable application architecture.
+I’m building **RuleGenius**, a platform for defining, managing, and executing complex data validation and transformation rules independently from application code.
 
-Key engineering areas included:
+As part of the platform, I’m designing **RuleScript**, a declarative domain-specific language (DSL) for portable data validation and transformation rules.
 
+Areas I’m exploring include:
+
+- DSL and language design
+- Rule evaluation and execution
+- Rule versioning and auditability
+- Validation and transformation pipelines
+- Separation of domain logic from application code
+- Portable execution across APIs, CLI tools, pipelines, and self-hosted environments
+
+RuleScript is currently a work in progress.
+
+→ https://www.rulegenius.com  
+→ https://www.rulegenius.com/rulescript/
+
+---
+
+### Ruralia
+
+**AI-assisted workflows · Agriculture · Conversational systems · Data platforms**
+
+I’m also building **Ruralia**, a conversational digital field notebook designed to make farm record-keeping easier through natural interaction rather than traditional data-entry workflows.
+
+The platform combines conversational AI with structured, deterministic application logic for recording and managing farm activities, expenses, sales, observations, labor, and other operational data.
+
+Engineering areas include:
+
+- AI-assisted conversational workflows
+- Structured data extraction and validation
+- Deterministic application logic around AI components
+- Backend services and APIs
+- PostgreSQL data architecture
+- Cloud-native deployment on Google Cloud
+- Multi-language conversational interfaces
+- Reporting and operational workflows
+
+→ https://ruralia.io
+
+---
+
+### Other Product Work
+
+**CronCommander** — Scheduling, automation, orchestration, and observability for scheduled workloads.  
+→ https://www.croncommander.com
+
+**Form-Talk** — R&D around conversational data collection, progressive validation, and event-driven workflows.  
+→ https://www.form-talk.com
+
+---
+
+## Production Platform Experience
+
+### Sustainability Information System (SIS)
+
+At COSA, I lead the technical architecture and long-term evolution of a private, multi-tenant data and analytics platform supporting international sustainability programs and complex stakeholder ecosystems.
+
+The platform has evolved over many years and handles data collection, validation, assessment, analytics, reporting, traceability, and governance requirements across different organizations and programs.
+
+My work spans:
+
+- Platform and cloud architecture
 - Multi-tenant access control and data isolation
-- Rule-driven assessments and validation workflows
-- Audit-ready data modeling and traceability
-- Schema evolution for changing sustainability standards
-- Performance improvements for large operational datasets
-- Governance workflows across clients, suppliers, and program administrators
+- Data ingestion, processing, and validation pipelines
+- Rule-driven assessments and calculation engines
+- PostgreSQL and analytical data architectures
+- APIs and external system integration
+- Auditability, provenance, and traceability
+- Security and privacy controls
+- Compliance-oriented engineering practices
+- Production reliability and infrastructure
+- Architecture modernization of long-lived systems
 
-Because the platform is private, source code and implementation details are not public. It represents some of my most substantial work in production architecture, domain modeling, security-conscious design, and long-term system evolution.
+Beyond implementation, I provide technical direction, architecture reviews, engineering guidance, infrastructure and technology planning, and make trade-offs across reliability, security, cost, delivery speed, and long-term maintainability.
 
----
-
-## Core Technologies
-
-**Linux • Python • Java • C/C++ • PostgreSQL • MySQL • Google Cloud Platform • Cloud Run • Docker • REST APIs • Data Engineering • Automation • Software Architecture**
-
----
-
-## How I Like to Work
-
-- High ownership, low ceremony
-- Clear boundaries and explicit trade-offs
-- Systems that remain understandable years later
-- Fewer abstractions, but better ones
-
-I work best with teams that value **thinking before scaling**, **simplicity over cleverness**, and **well-engineered systems over quick hacks**.
-
-I enjoy working close to the system:
-
-- Linux servers via SSH
-- Backend services and distributed systems
-- Production debugging and observability
-- Cloud infrastructure
-- Data pipelines and automation
-- Google Cloud Platform, especially:
-  - Cloud Run
-  - Compute Engine
-  - Cloud SQL
-  - Cloud Storage
-  - Cloud Schedule
+Because the platform is private, its source code and implementation details are not public.
 
 ---
 
-## Available For
+## Earlier Systems Engineering
 
-- Software Architecture
-- Cloud Architecture (GCP)
-- Linux & Automation
-- Data Engineering
-- Fractional CTO
-- Product Development
-- Technical Consulting
+Before my current platform work, I spent years building and operating systems across telecom, financial services, government, healthcare, retail, and industrial environments.
+
+That work included:
+
+- Large-scale VoIP and call-termination systems
+- Real-time routing, authorization, rating, and billing
+- Prepaid calling and e-wallet platforms
+- SMS and IVR systems
+- Financial calculation engines
+- National customs systems
+- Laboratory information systems for public health
+- Retail data collection and inventory systems
+- Linux infrastructure and production operations
+
+Working across these environments shaped how I think about **failure modes, operational simplicity, data integrity, system boundaries, and long-term maintainability**.
 
 ---
 
-📍 Madrid, Spain
+## Technology
 
-🏢 Founder of **Minibota Labs LLC**
+**Languages**  
+Python · Go · Java · C/C++ · SQL
 
+**Data**  
+PostgreSQL · MySQL · Oracle · BigQuery · Data pipelines · Data validation
+
+**Cloud & Infrastructure**  
+Google Cloud Platform · Cloud Run · Compute Engine · Cloud SQL · Cloud Storage · Docker · Linux · Cloudflare
+
+**Architecture**  
+Distributed systems · REST APIs · Multi-tenant systems · Rules engines · DSL design · Data architecture · Systems integration
+
+**Engineering & Operations**  
+Git · CI/CD · Observability · Production debugging · Security-conscious architecture · Automation
+
+I’ve also worked extensively with legacy and long-lived production systems. I’m comfortable modernizing systems incrementally rather than assuming that rewriting everything is the right answer.
+
+---
+
+## Engineering Principles
+
+I tend to favor:
+
+- **Clarity over cleverness**
+- **Simple abstractions with clear responsibilities**
+- **Explicit trade-offs instead of accidental complexity**
+- **Security and operability as architecture concerns**
+- **Incremental modernization over unnecessary rewrites**
+- **AI where it adds value, deterministic systems where correctness matters**
+- **Systems that the next engineer can understand**
+
+At Principal and engineering leadership level, I see architecture as more than choosing technologies. It is about helping teams make decisions that balance **delivery, reliability, security, cost, complexity, and long-term evolution**.
+
+---
+
+📍 Madrid, Spain  
+🏢 Founder, **Minibota Labs LLC**  
 🌐 https://www.minibota.com
