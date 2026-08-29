@@ -28,7 +28,7 @@ I work comfortably across the stack: architectural when required, close to the c
 
 ---
 
-## Current Product Engineering
+## Current Platforms & Product Engineering
 
 ### RuleGenius / RuleScript
 
@@ -77,21 +77,9 @@ https://ruralia.io
 
 ---
 
-### Other Product Work
-
-**CronCommander** — Scheduling, automation, orchestration, and observability for scheduled workloads.  
-https://www.croncommander.com
-
-**Form-Talk** — R&D around conversational data collection, progressive validation, and event-driven workflows.  
-https://www.form-talk.com
-
----
-
-## Production Platform Experience
-
 ### Sustainability Information System (SIS)
 
-At COSA, I lead the technical architecture and long-term evolution of a private, multi-tenant data and analytics platform supporting international sustainability programs and complex stakeholder ecosystems.
+At COSA, I lead the technical architecture and long-term evolution of a multi-tenant data and analytics platform supporting international sustainability programs and complex stakeholder ecosystems.
 
 The platform has evolved over many years and handles data collection, validation, assessment, analytics, reporting, traceability, and governance requirements across different organizations and programs.
 
@@ -109,9 +97,17 @@ My work spans:
 - Production reliability and infrastructure
 - Architecture modernization of long-lived systems
 
-Beyond implementation, I provide technical direction, architecture reviews, engineering guidance, infrastructure and technology planning, and make trade-offs across reliability, security, cost, delivery speed, and long-term maintainability.
+Beyond implementation, I provide technical direction, architecture reviews, engineering guidance and mentoring, infrastructure and technology planning, and technical resourcing, making trade-offs across reliability, security, cost, delivery speed, and long-term maintainability.
 
-Because the platform is private, its source code and implementation details are not public.
+---
+
+### Other Product Work
+
+**CronCommander** — Scheduling, automation, orchestration, and observability for scheduled workloads.  
+https://www.croncommander.com
+
+**Form-Talk** — R&D around conversational data collection, progressive validation, and event-driven workflows.  
+https://www.form-talk.com
 
 ---
 
@@ -167,8 +163,6 @@ I tend to favor:
 - **Incremental modernization over unnecessary rewrites**
 - **AI where it adds value, deterministic systems where correctness matters**
 - **Systems that the next engineer can understand**
-
-At Principal and engineering leadership level, I see architecture as more than choosing technologies. It is about helping teams make decisions that balance **delivery, reliability, security, cost, complexity, and long-term evolution**.
 
 ---
 
