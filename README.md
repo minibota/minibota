@@ -49,8 +49,8 @@ Areas I’m exploring include:
 
 RuleScript is currently a work in progress.
 
-→ https://www.rulegenius.com  
-→ https://www.rulegenius.com/rulescript/
+https://www.rulegenius.com  
+https://www.rulegenius.com/rulescript/
 
 ---
 
@@ -73,17 +73,17 @@ Engineering areas include:
 - Multi-language conversational interfaces
 - Reporting and operational workflows
 
-→ https://ruralia.io
+https://ruralia.io
 
 ---
 
 ### Other Product Work
 
 **CronCommander** — Scheduling, automation, orchestration, and observability for scheduled workloads.  
-→ https://www.croncommander.com
+https://www.croncommander.com
 
 **Form-Talk** — R&D around conversational data collection, progressive validation, and event-driven workflows.  
-→ https://www.form-talk.com
+https://www.form-talk.com
 
 ---
 
